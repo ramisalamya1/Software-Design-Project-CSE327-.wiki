@@ -21,7 +21,7 @@
 
 **Example:**
 
-          my_variable_name = "John"
+    my_variable_name = "John"
 
 **2.2. Constants**
 
@@ -32,8 +32,8 @@
 
 **Example:**
 
-          PI = 3. 14159
-          DATABASE_NAME = "user_data"
+    PI = 3. 14159
+    DATABASE_NAME = "user_data"
 
 **2.3. Functions**
 
@@ -42,17 +42,16 @@
 
 **Example:**
 
-           def calculate_total_price(price, tax_rate):
-           return price + (price * tax_rate)
+    def calculate_total_price(price, tax_rate):
+        return price + (price * tax_rate)
 
-           def get_user_info(user_id):
+    def get_user_info(user_id):
+    # Simulate fetching user info
+        return {"id": user_id, "name": "John Doe"}
 
-           # Simulate fetching user info
-           return {"id": user_id, "name": "John Doe"}
-
-           def send_email_notification(recipient_email, subject, message):
-           print(f"Sending email to {recipient_email}:
-           {subject}")
+    def send_email_notification(recipient_email, subject, message):
+        print(f"Sending email to {recipient_email}:
+            {subject}")
 
 **2.4. Classes**
 
@@ -65,11 +64,11 @@ variables.
 
 **Example:**
 
-           class UserProfile:
+    class UserProfile:
 
-           def __init__(self, name, age):
-           self.name = name
-           self.age = age
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
 
 **2.5. Packages and Modules**
 
@@ -81,18 +80,18 @@ although using underscores is discouraged.
 
 **Example:**
 
-           #Good module names
-           utils.py
-           Data_processing.py #Uses an underscore for readability
-           file_manager.py
+    #Good module names
+    utils.py
+    Data_processing.py #Uses an underscore for readability
+    file_manager.py
 
 **Example:**
 
-            #Good package names
-            myapp/__init__.py
-            models.py
-            views.py
-            utils.py
+    #Good package names
+    myapp/__init__.py
+    models.py
+    views.py
+    utils.py
 
 **3. Comments and Documentation Best Practices** :
 
@@ -104,21 +103,21 @@ although using underscores is discouraged.
 
 **Example:**
 
-            # Module-level comment
-            '''"
-            This module handles user authentication and authorization.
-            '''"
-            def calculate_area (radius):
-            '''"Calculate the area of a circle.
+    # Module-level comment
+    '''"
+    This module handles user authentication and authorization.
+    '''"
+    def calculate_area (radius):
+    '''"Calculate the area of a circle.
 
-            Args:
-                radius (float): Radius of the circle.
+    Args:
+        radius (float): Radius of the circle.
 
-            Returns:
-                float: Area of the circle.
-            '''"
+    Returns:
+        float: Area of the circle.
+    '''"
 
-            return 3.14 * radius ** 2 # Inline comment: Using n ≥ 3.14 for simplicity
+    return 3.14 * radius ** 2 # Inline comment: Using n ≥ 3.14 for simplicity
 
 **4. Formatting and Indentation Key Points:**
 
@@ -130,12 +129,12 @@ although using underscores is discouraged.
 
 **Example:**
 
-            # Correct PEP 8 indentation
-            def greet (name) :
-                if name:
-                    print (f"Hello, {name}")
-                else:
-                    print("Hello, World!")
+    # Correct PEP 8 indentation
+    def greet (name) :
+        if name:
+            print (f"Hello, {name}")
+        else:
+            print("Hello, World!")
 
 **5. Error Handling Best Practices:**
 
@@ -147,19 +146,19 @@ although using underscores is discouraged.
 
 **Examples:**
 
-             # Try-except block
-             try:
-                 result = 10 / 0
-             except ZeroDivisionError as e:
-                 print(f"Error: {e}")
+    # Try-except block
+    try:
+        result = 10 / 0
+    except ZeroDivisionError as e:
+        print(f"Error: {e}")
 
-             # Custom exception
-             class InvalidEmailError (Exception):
-                  ''"Raised when an email format is invalid.""
+    # Custom exception
+    class InvalidEmailError (Exception):
+         ''"Raised when an email format is invalid.""
 
-             def validate_email(email):
-                 if "@" not in email:
-                     raise InvalidEmailError(f"{email} is invalid")
+    def validate_email(email):
+        if "@" not in email:
+            raise InvalidEmailError(f"{email} is invalid")
 
 **6. Import Formatting Conventions:**
 
@@ -175,11 +174,11 @@ although using underscores is discouraged.
 
 **Example:**
 
-             import os
-             from sys import argv
-             import requests
-             from django.db import models
-             from myapp.utils import helper_function
+    import os
+    from sys import argv
+    import requests
+    from django.db import models
+    from myapp.utils import helper_function
 
 **7. URL Formatting Best Practices:**
 
@@ -190,15 +189,15 @@ although using underscores is discouraged.
 ● In web frameworks (e.g., Flask), use named route parameters.
 
 **Example:**
-             from urllib. parse import urljoin
+    from urllib. parse import urljoin
 
-             base_url = "https://api.example.com/v1/"
-             endpoint = urljoin (base_url, "users")
+    base_url = "https://api.example.com/v1/"
+    endpoint = urljoin (base_url, "users")
 
-             # Flask route with parameters
-             @app. route("/user/<int:user_id›")
-             def get_user(user_id) :
-                 ...
+    # Flask route with parameters
+    @app. route("/user/<int:user_id›")
+    def get_user(user_id) :
+        ...
 
 **8. Template Style Frameworks** :
 
@@ -208,18 +207,18 @@ although using underscores is discouraged.
 
 **Example (Django Template)** :
 
-              <!-- base.html -->
-              <html>
-                <body>
-                  {% block content %}{ endblock %}
-                </body>
-              </html>
+    <!-- base.html -->
+    <html>
+      <body>
+        {% block content %}{ endblock %}
+      </body>
+    </html>
 
-              <!-- child.html -->
-              {% extends "base.html" %}
-              {% block content %}
-                <h1>Welcome, { user }}</h1>
-              {% endbLock %}
+    <!-- child.html -->
+    {% extends "base.html" %}
+    {% block content %}
+      <h1>Welcome, { user }}</h1>
+    {% endbLock %}
 
 **9. Code Readability & Reusability Practices** :
 
@@ -231,9 +230,9 @@ although using underscores is discouraged.
 
 **Example:**
 
-              # Reusable utility function
-              def format_name(first, last): 
-                  return f"{last, {first}"
+    # Reusable utility function
+    def format_name(first, last): 
+        return f"{last, {first}"
 
 **10. Testing & Quality Assurance Standards** : 
 
@@ -243,8 +242,8 @@ although using underscores is discouraged.
 
 **Example (pytest)** :
 
-              def test_addition():
-                  assert add (2, 3) == 5
+    def test_addition():
+        assert add (2, 3) == 5
 
 **11. Security Key Practices** :
 
@@ -256,8 +255,8 @@ although using underscores is discouraged.
 
 **Example** :
 
-              # Safe SQL with parameterization (using SQLAlchemy)
-              result = db. session execute("SELECT * FROM users WHERE id = id", {"id": user_id})
+    # Safe SQL with parameterization (using SQLAlchemy)
+    result = db. session execute("SELECT * FROM users WHERE id = id", {"id": user_id})
 
 **12. References**
 
